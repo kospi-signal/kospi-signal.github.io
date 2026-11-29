@@ -1,0 +1,13 @@
+{
+  "status": "ready",
+  "targetDate": "2026-11-27",
+  "compared": 880,
+  "missing": 0,
+  "excluded": 27,
+  "forecastExcluded": 1,
+  "meanAbsoluteError": 3.974672993677264,
+  "message": "2026-11-27 정산 비교 880개, 미확인 0개, 거래 없음 27개, 장전 예측 제외 후 거래 1개. 출처: 네이버 금융 공개 polling 웹 크롤링 (비공식·지연 가능); 기준과 이용 조건은 원본 기록을 따릅니다.",
+  "runDate": "2026-11-30",
+  "attemptedAt": "2026-11-29T22:00:15.021Z",
+  "runId": "46315251060.1"
+}
