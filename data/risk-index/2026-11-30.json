@@ -1,0 +1,46 @@
+{
+  "version": 2,
+  "date": "2026-11-30",
+  "generated_at": "2026-11-29T23:20:54.643Z",
+  "market_at": "2026-11-29T23:20:54.500Z",
+  "history_date": "2026-11-27",
+  "score": 8,
+  "base_score": 8,
+  "shock_floor": 0,
+  "parts": [
+    3,
+    0,
+    3,
+    2
+  ],
+  "sidecar_status": "unknown",
+  "coverage": {
+    "stocks": 880,
+    "flow": 908,
+    "total": 908
+  },
+  "us_session": {
+    "date": "2026-11-27",
+    "close": "13:00",
+    "closed_at": "2026-11-27T18:00:00.000Z"
+  },
+  "observation_times": {
+    "sp": "2026-11-27T13:38:39-05:00",
+    "nasdaq": "2026-11-27T14:15:59-05:00",
+    "sox": "2026-11-27T14:15:59-05:00",
+    "vix": "2026-11-27T16:15:00-05:00",
+    "fx": "2026-11-30T07:09:15+09:00"
+  },
+  "inputs": {
+    "vix": 23.81,
+    "sp_change": 1.6,
+    "nasdaq_change": 2.31,
+    "sox_change": 4.69,
+    "fx_change": -0.48,
+    "prior_kospi_change": 4.34,
+    "falling_share": 0.15681818181818183,
+    "severe_share": 0.014772727272727272,
+    "volatile_share": 0.25,
+    "selling_share": 0.09030837004405286
+  }
+}
