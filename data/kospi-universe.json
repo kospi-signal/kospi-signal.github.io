@@ -3,9 +3,9 @@
   "kind": "kospi_universe",
   "market": "KOSPI",
   "license_status": "unconfirmed",
-  "candidates_as_of": "2026-11-26",
-  "collected_at": "2026-11-27T09:45:53.407Z",
-  "verified_at": "2026-11-29T21:11:09.595Z",
+  "candidates_as_of": "2026-11-27",
+  "collected_at": "2026-11-30T09:46:15.066Z",
+  "verified_at": "2026-11-30T09:46:20.535Z",
   "source": {
     "method": "candidate_verification",
     "url": "https://polling.finance.naver.com/api/realtime/domestic/stock/",
@@ -14,25 +14,25 @@
       "https://api.stock.naver.com": {
         "robots_url": "https://api.stock.naver.com/robots.txt",
         "robots_status": 404,
-        "checked_at": "2026-11-29T21:11:03.559Z",
+        "checked_at": "2026-11-30T09:46:14.315Z",
         "allowed": true
       },
       "https://polling.finance.naver.com": {
         "robots_url": "https://polling.finance.naver.com/robots.txt",
         "robots_status": 404,
-        "checked_at": "2026-11-29T21:11:04.933Z",
+        "checked_at": "2026-11-30T09:46:15.877Z",
         "allowed": true
       }
     }
   },
   "candidate_source": {
-    "url": "https://aikstockdata.com/data/public/daily/quotes_20261126.csv",
-    "basDt": "2026-11-26",
+    "url": "https://aikstockdata.com/data/public/daily/quotes_20261127.csv",
+    "basDt": "2026-11-27",
     "filter": "mrktCtg=KOSPI",
     "kospi_rows": 908,
-    "retrieved_at": "2026-11-27T09:45:53.407Z",
+    "retrieved_at": "2026-11-30T09:46:15.066Z",
     "robots_url": "https://aikstockdata.com/robots.txt",
-    "robots_checked_at": "2026-11-27T09:45:53.341Z",
+    "robots_checked_at": "2026-11-30T09:46:14.924Z",
     "origin": "금융위원회 공공데이터포털·한국거래소 (via aikstockdata public daily CSV)",
     "license_url": "https://aikstockdata.com/licenses/aiksd-public-1.1.txt"
   },
