@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "target_date": "2026-12-01",
+  "status": "experimental",
+  "reason": "saved",
+  "not_applicable": false,
+  "attempted_at": "2026-11-30T23:36:33.462Z",
+  "phase": "before-open"
+}
