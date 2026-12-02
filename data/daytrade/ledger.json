@@ -234,6 +234,15 @@
       "market_return": -0.182,
       "mean_high": 3.7812,
       "mean_low": -0.2991
+    },
+    {
+      "date": "2026-12-02",
+      "settled": 20,
+      "net_return": -0.409,
+      "win_rate": 0.5,
+      "market_return": -0.2637,
+      "mean_high": 1.7193,
+      "mean_low": -1.6218
     }
   ]
 }
