@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-04T00:01:44.539Z",
+  "generatedAt": "2026-12-04T06:32:35.633Z",
   "sourceContract": "Each date is listed only when a mode-specific snapshot file exists; operating dates use the latest stage file present (latestStages).",
   "stage": "1530",
   "availableDates": {
@@ -84,7 +84,7 @@
       "2026-12-01": "1530",
       "2026-12-02": "1530",
       "2026-12-03": "1530",
-      "2026-12-04": "0900"
+      "2026-12-04": "1530"
     }
   }
 }

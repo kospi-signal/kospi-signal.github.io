@@ -22967,7 +22967,10 @@
       "expected_close": 0.596,
       "expected_high": 2.9806,
       "expected_low": -1.8145,
-      "turnover_krw": 1922086460
+      "turnover_krw": 1922086460,
+      "actual_close": 0.506,
+      "actual_high": 1.012,
+      "actual_low": -1.7078
     },
     {
       "rank": 2,
@@ -22977,7 +22980,10 @@
       "expected_close": 0.5122,
       "expected_high": 2.2384,
       "expected_low": -1.3193,
-      "turnover_krw": 69916898625
+      "turnover_krw": 69916898625,
+      "actual_close": 2.0958,
+      "actual_high": 2.6347,
+      "actual_low": 0
     },
     {
       "rank": 3,
@@ -22987,7 +22993,10 @@
       "expected_close": 0.5107,
       "expected_high": 2.745,
       "expected_low": -1.7986,
-      "turnover_krw": 1067859408
+      "turnover_krw": 1067859408,
+      "actual_close": 0.5059,
+      "actual_high": 3.204,
+      "actual_low": -0.1686
     },
     {
       "rank": 4,
@@ -22997,7 +23006,10 @@
       "expected_close": 0.493,
       "expected_high": 2.0005,
       "expected_low": -1.1503,
-      "turnover_krw": 1649504075
+      "turnover_krw": 1649504075,
+      "actual_close": 0.1721,
+      "actual_high": 1.5491,
+      "actual_low": -0.1721
     },
     {
       "rank": 5,
@@ -23007,7 +23019,10 @@
       "expected_close": 0.4913,
       "expected_high": 3.3442,
       "expected_low": -2.2401,
-      "turnover_krw": 3658017880
+      "turnover_krw": 3658017880,
+      "actual_close": -3.5152,
+      "actual_high": 2.5455,
+      "actual_low": -4
     },
     {
       "rank": 6,
@@ -23017,7 +23032,10 @@
       "expected_close": 0.4912,
       "expected_high": 2.0418,
       "expected_low": -1.2669,
-      "turnover_krw": 1660123243
+      "turnover_krw": 1660123243,
+      "actual_close": -4.2122,
+      "actual_high": 0.936,
+      "actual_low": -4.5242
     },
     {
       "rank": 7,
@@ -23027,7 +23045,10 @@
       "expected_close": 0.4728,
       "expected_high": 2.4433,
       "expected_low": -1.5564,
-      "turnover_krw": 19858327620
+      "turnover_krw": 19858327620,
+      "actual_close": -1.2367,
+      "actual_high": 1.7668,
+      "actual_low": -1.9435
     },
     {
       "rank": 8,
@@ -23037,7 +23058,10 @@
       "expected_close": 0.4727,
       "expected_high": 3.2793,
       "expected_low": -2.2235,
-      "turnover_krw": 1979020815
+      "turnover_krw": 1979020815,
+      "actual_close": -4.4563,
+      "actual_high": 1.426,
+      "actual_low": -4.9911
     },
     {
       "rank": 9,
@@ -23047,7 +23071,10 @@
       "expected_close": 0.4645,
       "expected_high": 1.9205,
       "expected_low": -1.179,
-      "turnover_krw": 3435363033
+      "turnover_krw": 3435363033,
+      "actual_close": -0.8226,
+      "actual_high": 0.47,
+      "actual_low": -1.9976
     },
     {
       "rank": 10,
@@ -23057,7 +23084,10 @@
       "expected_close": 0.4573,
       "expected_high": 2.3477,
       "expected_low": -1.4768,
-      "turnover_krw": 2382282250
+      "turnover_krw": 2382282250,
+      "actual_close": 1.9286,
+      "actual_high": 2.4108,
+      "actual_low": -0.3857
     },
     {
       "rank": 11,
@@ -23067,7 +23097,10 @@
       "expected_close": 0.4426,
       "expected_high": 2.4052,
       "expected_low": -1.5106,
-      "turnover_krw": 29525368590
+      "turnover_krw": 29525368590,
+      "actual_close": -1.5795,
+      "actual_high": 0.9872,
+      "actual_low": -2.4679
     },
     {
       "rank": 12,
@@ -23077,7 +23110,10 @@
       "expected_close": 0.4416,
       "expected_high": 2.6883,
       "expected_low": -1.843,
-      "turnover_krw": 17070633415
+      "turnover_krw": 17070633415,
+      "actual_close": 1.6327,
+      "actual_high": 2.2449,
+      "actual_low": -0.9184
     },
     {
       "rank": 13,
@@ -23087,7 +23123,10 @@
       "expected_close": 0.4394,
       "expected_high": 2.1271,
       "expected_low": -1.3118,
-      "turnover_krw": 14918789030
+      "turnover_krw": 14918789030,
+      "actual_close": 0.2212,
+      "actual_high": 1.3274,
+      "actual_low": -0.885
     },
     {
       "rank": 14,
@@ -23097,7 +23136,10 @@
       "expected_close": 0.433,
       "expected_high": 3.0093,
       "expected_low": -2.0009,
-      "turnover_krw": 3903802750
+      "turnover_krw": 3903802750,
+      "actual_close": -1.2868,
+      "actual_high": 2.9412,
+      "actual_low": -1.4706
     },
     {
       "rank": 15,
@@ -23107,7 +23149,10 @@
       "expected_close": 0.422,
       "expected_high": 1.8467,
       "expected_low": -1.1627,
-      "turnover_krw": 1861451445
+      "turnover_krw": 1861451445,
+      "actual_close": 1.7717,
+      "actual_high": 2.1654,
+      "actual_low": 0
     },
     {
       "rank": 16,
@@ -23117,7 +23162,10 @@
       "expected_close": 0.4093,
       "expected_high": 2.8006,
       "expected_low": -1.8986,
-      "turnover_krw": 6882159995
+      "turnover_krw": 6882159995,
+      "actual_close": 1.0753,
+      "actual_high": 1.9201,
+      "actual_low": -0.9217
     },
     {
       "rank": 17,
@@ -23127,7 +23175,10 @@
       "expected_close": 0.4068,
       "expected_high": 2.4452,
       "expected_low": -1.6724,
-      "turnover_krw": 13858433458
+      "turnover_krw": 13858433458,
+      "actual_close": -1.6529,
+      "actual_high": 0.6198,
+      "actual_low": -2.686
     },
     {
       "rank": 18,
@@ -23137,7 +23188,10 @@
       "expected_close": 0.3929,
       "expected_high": 2.5584,
       "expected_low": -1.7387,
-      "turnover_krw": 11508508030
+      "turnover_krw": 11508508030,
+      "actual_close": -1.3117,
+      "actual_high": 1.0802,
+      "actual_low": -2.5463
     },
     {
       "rank": 19,
@@ -23147,7 +23201,10 @@
       "expected_close": 0.3912,
       "expected_high": 2.9057,
       "expected_low": -1.9965,
-      "turnover_krw": 1226574871
+      "turnover_krw": 1226574871,
+      "actual_close": 13.0119,
+      "actual_high": 15.9841,
+      "actual_low": 6.3408
     },
     {
       "rank": 20,
@@ -23157,9 +23214,19 @@
       "expected_close": 0.3908,
       "expected_high": 2.5532,
       "expected_low": -1.8296,
-      "turnover_krw": 3311058415
+      "turnover_krw": 3311058415,
+      "actual_close": 1.9802,
+      "actual_high": 7.0957,
+      "actual_low": -0.8251
     }
   ],
-  "result": null,
+  "result": {
+    "settled": 20,
+    "net_return": 0.0414,
+    "win_rate": 0.5,
+    "market_return": -2.8486,
+    "mean_high": 2.716,
+    "mean_low": -1.3135
+  },
   "notice": "09:00 score from the actual open; for information only, not investment advice. Returns are not guaranteed."
 }
