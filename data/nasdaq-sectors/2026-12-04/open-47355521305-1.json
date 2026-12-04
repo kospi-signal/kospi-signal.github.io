@@ -1,0 +1,2080 @@
+{
+  "schema_version": 1,
+  "started_at": "2026-12-04T14:36:20.961Z",
+  "completed_at": "2026-12-04T14:36:35.119Z",
+  "status": "complete",
+  "source": "nasdaq-unofficial",
+  "license_status": "unconfirmed",
+  "sectors": {
+    "IXCO": {
+      "status": "ok",
+      "group": "sector",
+      "requested_at": "2026-12-04T14:36:20.961Z",
+      "received_at": "2026-12-04T14:36:21.769Z",
+      "data": {
+        "name": "NASDAQ Computer",
+        "price": 24096.29,
+        "net_change": -446.27,
+        "percent_change": -1.82,
+        "previous_close": 24542.56,
+        "day_low": 23926.74,
+        "day_high": 24104.96,
+        "delta_indicator": "down",
+        "is_real_time": false,
+        "market_status": "Open",
+        "last_trade_at": "Dec 4, 2026 9:34 AM ET"
+      },
+      "historical": [
+        {
+          "date": "12/03/2026",
+          "open": 24304.42,
+          "high": 24659.41,
+          "low": 24218.2,
+          "close": 24542.56,
+          "volume": null
+        },
+        {
+          "date": "12/02/2026",
+          "open": 24415.22,
+          "high": 24480.38,
+          "low": 24153.75,
+          "close": 24355.39,
+          "volume": null
+        },
+        {
+          "date": "12/01/2026",
+          "open": 24380.98,
+          "high": 24710.09,
+          "low": 24242.49,
+          "close": 24629.74,
+          "volume": null
+        },
+        {
+          "date": "11/30/2026",
+          "open": 23887.07,
+          "high": 24316.61,
+          "low": 23878.88,
+          "close": 24210.09,
+          "volume": null
+        },
+        {
+          "date": "11/27/2026",
+          "open": 23624.37,
+          "high": 23761.99,
+          "low": 23225.89,
+          "close": 23737.61,
+          "volume": null
+        },
+        {
+          "date": "11/25/2026",
+          "open": 22450.21,
+          "high": 23224.37,
+          "low": 22111.11,
+          "close": 23204.74,
+          "volume": null
+        },
+        {
+          "date": "11/24/2026",
+          "open": 23531.07,
+          "high": 23605.44,
+          "low": 23082.84,
+          "close": 23405.24,
+          "volume": null
+        },
+        {
+          "date": "11/23/2026",
+          "open": 24294.76,
+          "high": 24383.69,
+          "low": 23650.13,
+          "close": 24027.93,
+          "volume": null
+        },
+        {
+          "date": "11/20/2026",
+          "open": 23423.89,
+          "high": 23614.95,
+          "low": 22046.39,
+          "close": 22176.59,
+          "volume": null
+        }
+      ]
+    },
+    "IXTC": {
+      "status": "ok",
+      "group": "sector",
+      "requested_at": "2026-12-04T14:36:21.978Z",
+      "received_at": "2026-12-04T14:36:22.284Z",
+      "data": {
+        "name": "NASDAQ Telecommunications",
+        "price": 503.73,
+        "net_change": -4.84,
+        "percent_change": -0.95,
+        "previous_close": 508.57,
+        "day_low": 499.11,
+        "day_high": 505.31,
+        "delta_indicator": "down",
+        "is_real_time": false,
+        "market_status": "Open",
+        "last_trade_at": "Dec 4, 2026 9:34 AM ET"
+      },
+      "historical": [
+        {
+          "date": "12/03/2026",
+          "open": 505.8382,
+          "high": 514.5793,
+          "low": 504.0762,
+          "close": 508.5708,
+          "volume": null
+        },
+        {
+          "date": "12/02/2026",
+          "open": 495.9899,
+          "high": 505.9439,
+          "low": 495.1249,
+          "close": 504.4639,
+          "volume": null
+        },
+        {
+          "date": "12/01/2026",
+          "open": 501.1879,
+          "high": 502.7121,
+          "low": 496.4192,
+          "close": 498.8186,
+          "volume": null
+        },
+        {
+          "date": "11/30/2026",
+          "open": 478.5746,
+          "high": 494.7883,
+          "low": 478.5278,
+          "close": 494.6688,
+          "volume": null
+        },
+        {
+          "date": "11/27/2026",
+          "open": 475.1113,
+          "high": 483.7138,
+          "low": 471.3153,
+          "close": 483.6925,
+          "volume": null
+        },
+        {
+          "date": "11/25/2026",
+          "open": 438.8386,
+          "high": 467.1153,
+          "low": 432.6332,
+          "close": 464.9964,
+          "volume": null
+        },
+        {
+          "date": "11/24/2026",
+          "open": 476.1323,
+          "high": 476.8623,
+          "low": 455.7424,
+          "close": 461.1494,
+          "volume": null
+        },
+        {
+          "date": "11/23/2026",
+          "open": 494.1083,
+          "high": 497.7692,
+          "low": 479.2928,
+          "close": 480.1369,
+          "volume": null
+        },
+        {
+          "date": "11/20/2026",
+          "open": 473.3193,
+          "high": 479.6494,
+          "low": 458.1117,
+          "close": 459.4608,
+          "volume": null
+        }
+      ]
+    },
+    "IXFN": {
+      "status": "ok",
+      "group": "sector",
+      "requested_at": "2026-12-04T14:36:22.584Z",
+      "received_at": "2026-12-04T14:36:22.845Z",
+      "data": {
+        "name": "NASDAQ Other Finance",
+        "price": 12295.85,
+        "net_change": -3.06,
+        "percent_change": -0.02,
+        "previous_close": 12298.91,
+        "day_low": 12290.09,
+        "day_high": 12326.16,
+        "delta_indicator": "down",
+        "is_real_time": false,
+        "market_status": "Open",
+        "last_trade_at": "Dec 4, 2026 9:35 AM ET"
+      },
+      "historical": [
+        {
+          "date": "12/03/2026",
+          "open": 12168.18,
+          "high": 12327.2,
+          "low": 12155.6,
+          "close": 12298.91,
+          "volume": null
+        },
+        {
+          "date": "12/02/2026",
+          "open": 12333.3,
+          "high": 12471.96,
+          "low": 12331.82,
+          "close": 12409.46,
+          "volume": null
+        },
+        {
+          "date": "12/01/2026",
+          "open": 12335.85,
+          "high": 12409.92,
+          "low": 12298.85,
+          "close": 12330.55,
+          "volume": null
+        },
+        {
+          "date": "11/30/2026",
+          "open": 12227.56,
+          "high": 12281.38,
+          "low": 12152.37,
+          "close": 12210.42,
+          "volume": null
+        },
+        {
+          "date": "11/27/2026",
+          "open": 12205.78,
+          "high": 12223.79,
+          "low": 12099.3,
+          "close": 12217.55,
+          "volume": null
+        },
+        {
+          "date": "11/25/2026",
+          "open": 11767.13,
+          "high": 12057.7,
+          "low": 11689.37,
+          "close": 12021.32,
+          "volume": null
+        },
+        {
+          "date": "11/24/2026",
+          "open": 11871.25,
+          "high": 12003.28,
+          "low": 11836.13,
+          "close": 11929.75,
+          "volume": null
+        },
+        {
+          "date": "11/23/2026",
+          "open": 12007.83,
+          "high": 12080.28,
+          "low": 11927.76,
+          "close": 11952.02,
+          "volume": null
+        },
+        {
+          "date": "11/20/2026",
+          "open": 11908.18,
+          "high": 12021.32,
+          "low": 11599.41,
+          "close": 11624.59,
+          "volume": null
+        }
+      ]
+    },
+    "IXBK": {
+      "status": "ok",
+      "group": "sector",
+      "requested_at": "2026-12-04T14:36:23.177Z",
+      "received_at": "2026-12-04T14:36:24.136Z",
+      "data": {
+        "name": "NASDAQ Bank",
+        "price": 4869.91,
+        "net_change": 17.78,
+        "percent_change": 0.37,
+        "previous_close": 4852.13,
+        "day_low": 4869.7,
+        "day_high": 4890.39,
+        "delta_indicator": "up",
+        "is_real_time": false,
+        "market_status": "Open",
+        "last_trade_at": "Dec 4, 2026 9:35 AM ET"
+      },
+      "historical": [
+        {
+          "date": "12/03/2026",
+          "open": 4838.54,
+          "high": 4857.39,
+          "low": 4803.18,
+          "close": 4852.13,
+          "volume": null
+        },
+        {
+          "date": "12/02/2026",
+          "open": 4988.34,
+          "high": 5004.43,
+          "low": 4948.18,
+          "close": 4948.61,
+          "volume": null
+        },
+        {
+          "date": "12/01/2026",
+          "open": 5027.93,
+          "high": 5028.87,
+          "low": 4969.75,
+          "close": 4979.42,
+          "volume": null
+        },
+        {
+          "date": "11/30/2026",
+          "open": 5085.87,
+          "high": 5085.95,
+          "low": 5015.19,
+          "close": 5018.54,
+          "volume": null
+        },
+        {
+          "date": "11/27/2026",
+          "open": 5067.34,
+          "high": 5074.89,
+          "low": 5047.91,
+          "close": 5066.39,
+          "volume": null
+        },
+        {
+          "date": "11/25/2026",
+          "open": 4969.75,
+          "high": 5037.68,
+          "low": 4959.34,
+          "close": 5028.93,
+          "volume": null
+        },
+        {
+          "date": "11/24/2026",
+          "open": 4978.12,
+          "high": 5030.98,
+          "low": 4969.97,
+          "close": 5013.96,
+          "volume": null
+        },
+        {
+          "date": "11/23/2026",
+          "open": 4996.39,
+          "high": 5000.66,
+          "low": 4964.61,
+          "close": 4993.62,
+          "volume": null
+        },
+        {
+          "date": "11/20/2026",
+          "open": 4986.11,
+          "high": 5040.95,
+          "low": 4897.19,
+          "close": 4906.95,
+          "volume": null
+        }
+      ]
+    },
+    "IXIS": {
+      "status": "ok",
+      "group": "sector",
+      "requested_at": "2026-12-04T14:36:24.416Z",
+      "received_at": "2026-12-04T14:36:24.628Z",
+      "data": {
+        "name": "NASDAQ Insurance",
+        "price": 17316.28,
+        "net_change": 220.5,
+        "percent_change": 1.29,
+        "previous_close": 17095.78,
+        "day_low": 17304.38,
+        "day_high": 17333.91,
+        "delta_indicator": "up",
+        "is_real_time": false,
+        "market_status": "Open",
+        "last_trade_at": "Dec 4, 2026 9:35 AM ET"
+      },
+      "historical": [
+        {
+          "date": "12/03/2026",
+          "open": 16908.33,
+          "high": 17095.78,
+          "low": 16777.92,
+          "close": 17095.78,
+          "volume": null
+        },
+        {
+          "date": "12/02/2026",
+          "open": 16994.58,
+          "high": 17202.83,
+          "low": 16977.79,
+          "close": 17148.65,
+          "volume": null
+        },
+        {
+          "date": "12/01/2026",
+          "open": 17104.5,
+          "high": 17107.61,
+          "low": 16852.82,
+          "close": 16884.68,
+          "volume": null
+        },
+        {
+          "date": "11/30/2026",
+          "open": 17344.08,
+          "high": 17358.48,
+          "low": 17081.85,
+          "close": 17130.97,
+          "volume": null
+        },
+        {
+          "date": "11/27/2026",
+          "open": 17187.78,
+          "high": 17398.99,
+          "low": 17187.78,
+          "close": 17397.96,
+          "volume": null
+        },
+        {
+          "date": "11/25/2026",
+          "open": 17172.33,
+          "high": 17334,
+          "low": 17119.48,
+          "close": 17221.87,
+          "volume": null
+        },
+        {
+          "date": "11/24/2026",
+          "open": 16853.75,
+          "high": 17129.53,
+          "low": 16801.98,
+          "close": 17097.56,
+          "volume": null
+        },
+        {
+          "date": "11/23/2026",
+          "open": 16611.94,
+          "high": 16862.61,
+          "low": 16611.75,
+          "close": 16810.94,
+          "volume": null
+        },
+        {
+          "date": "11/20/2026",
+          "open": 16883.43,
+          "high": 17068.45,
+          "low": 16675.19,
+          "close": 16705.76,
+          "volume": null
+        }
+      ]
+    },
+    "IXHC": {
+      "status": "ok",
+      "group": "sector",
+      "requested_at": "2026-12-04T14:36:24.857Z",
+      "received_at": "2026-12-04T14:36:25.006Z",
+      "data": {
+        "name": "NASDAQ Health Care Index",
+        "price": 1444.43,
+        "net_change": 17.24,
+        "percent_change": 1.21,
+        "previous_close": 1427.19,
+        "day_low": 1432.51,
+        "day_high": 1444.51,
+        "delta_indicator": "up",
+        "is_real_time": false,
+        "market_status": "Open",
+        "last_trade_at": "Dec 4, 2026 9:35 AM ET"
+      },
+      "historical": [
+        {
+          "date": "12/03/2026",
+          "open": 1422.22,
+          "high": 1429.65,
+          "low": 1415.47,
+          "close": 1427.19,
+          "volume": null
+        },
+        {
+          "date": "12/02/2026",
+          "open": 1406.6,
+          "high": 1436.56,
+          "low": 1406.38,
+          "close": 1431.26,
+          "volume": null
+        },
+        {
+          "date": "12/01/2026",
+          "open": 1401.84,
+          "high": 1410.91,
+          "low": 1392.48,
+          "close": 1397.13,
+          "volume": null
+        },
+        {
+          "date": "11/30/2026",
+          "open": 1408.31,
+          "high": 1412.77,
+          "low": 1386.18,
+          "close": 1401.91,
+          "volume": null
+        },
+        {
+          "date": "11/27/2026",
+          "open": 1386.9,
+          "high": 1397.33,
+          "low": 1374.77,
+          "close": 1396.63,
+          "volume": null
+        },
+        {
+          "date": "11/25/2026",
+          "open": 1380.78,
+          "high": 1395,
+          "low": 1356.85,
+          "close": 1386.88,
+          "volume": null
+        },
+        {
+          "date": "11/24/2026",
+          "open": 1338.46,
+          "high": 1395.96,
+          "low": 1338.46,
+          "close": 1393.18,
+          "volume": null
+        },
+        {
+          "date": "11/23/2026",
+          "open": 1314.37,
+          "high": 1336.18,
+          "low": 1313.71,
+          "close": 1331.5,
+          "volume": null
+        },
+        {
+          "date": "11/20/2026",
+          "open": 1302.75,
+          "high": 1317.94,
+          "low": 1279.99,
+          "close": 1282.67,
+          "volume": null
+        }
+      ]
+    },
+    "IXTR": {
+      "status": "ok",
+      "group": "sector",
+      "requested_at": "2026-12-04T14:36:25.289Z",
+      "received_at": "2026-12-04T14:36:25.550Z",
+      "data": {
+        "name": "NASDAQ Transportation",
+        "price": 8283.24,
+        "net_change": -6.74,
+        "percent_change": -0.08,
+        "previous_close": 8289.98,
+        "day_low": 8279.77,
+        "day_high": 8333.13,
+        "delta_indicator": "down",
+        "is_real_time": false,
+        "market_status": "Open",
+        "last_trade_at": "Dec 4, 2026 9:35 AM ET"
+      },
+      "historical": {
+        "error": "Unexpected historical payload"
+      }
+    },
+    "NBI": {
+      "status": "ok",
+      "group": "sector",
+      "requested_at": "2026-12-04T14:36:25.918Z",
+      "received_at": "2026-12-04T14:36:26.088Z",
+      "data": {
+        "name": "NASDAQ Biotechnology",
+        "price": 7807.75,
+        "net_change": 91.31,
+        "percent_change": 1.18,
+        "previous_close": 7716.44,
+        "day_low": 7744.66,
+        "day_high": 7810.65,
+        "delta_indicator": "up",
+        "is_real_time": false,
+        "market_status": "Open",
+        "last_trade_at": "Dec 4, 2026 9:35 AM ET"
+      },
+      "historical": [
+        {
+          "date": "12/03/2026",
+          "open": 7686.49,
+          "high": 7731.13,
+          "low": 7643.04,
+          "close": 7716.44,
+          "volume": null
+        },
+        {
+          "date": "12/02/2026",
+          "open": 7530.56,
+          "high": 7721.79,
+          "low": 7530.53,
+          "close": 7696.66,
+          "volume": null
+        },
+        {
+          "date": "12/01/2026",
+          "open": 7484.74,
+          "high": 7547.44,
+          "low": 7438.99,
+          "close": 7466.65,
+          "volume": null
+        },
+        {
+          "date": "11/30/2026",
+          "open": 7534.02,
+          "high": 7564.61,
+          "low": 7391.42,
+          "close": 7492.85,
+          "volume": null
+        },
+        {
+          "date": "11/27/2026",
+          "open": 7381.86,
+          "high": 7442.91,
+          "low": 7311.94,
+          "close": 7439.92,
+          "volume": null
+        },
+        {
+          "date": "11/25/2026",
+          "open": 7374.5,
+          "high": 7447.26,
+          "low": 7238.97,
+          "close": 7400.3,
+          "volume": null
+        },
+        {
+          "date": "11/24/2026",
+          "open": 7132.95,
+          "high": 7462.49,
+          "low": 7132.95,
+          "close": 7439.26,
+          "volume": null
+        },
+        {
+          "date": "11/23/2026",
+          "open": 6952.48,
+          "high": 7088.92,
+          "low": 6945.15,
+          "close": 7062.5,
+          "volume": null
+        },
+        {
+          "date": "11/20/2026",
+          "open": 6887.6,
+          "high": 6980.46,
+          "low": 6767.31,
+          "close": 6781.89,
+          "volume": null
+        }
+      ]
+    },
+    "IXID": {
+      "status": "ok",
+      "group": "sector",
+      "requested_at": "2026-12-04T14:36:26.374Z",
+      "received_at": "2026-12-04T14:36:26.617Z",
+      "data": {
+        "name": "NASDAQ Industrial",
+        "price": 13189.28,
+        "net_change": 28.97,
+        "percent_change": 0.22,
+        "previous_close": 13160.31,
+        "day_low": 13135.03,
+        "day_high": 13214.4,
+        "delta_indicator": "up",
+        "is_real_time": false,
+        "market_status": "Open",
+        "last_trade_at": "Dec 4, 2026 9:35 AM ET"
+      },
+      "historical": [
+        {
+          "date": "12/03/2026",
+          "open": 39.75,
+          "high": 39.9569,
+          "low": 39.64,
+          "close": 39.9569,
+          "volume": 4337
+        },
+        {
+          "date": "12/02/2026",
+          "open": 39.76,
+          "high": 39.8293,
+          "low": 39.73,
+          "close": 39.7942,
+          "volume": 3541
+        },
+        {
+          "date": "12/01/2026",
+          "open": 39.75,
+          "high": 39.75,
+          "low": 39.39,
+          "close": 39.5542,
+          "volume": 51565
+        },
+        {
+          "date": "11/30/2026",
+          "open": 40.15,
+          "high": 40.15,
+          "low": 39.79,
+          "close": 39.8162,
+          "volume": 6916
+        },
+        {
+          "date": "11/27/2026",
+          "open": 40.245,
+          "high": 40.32,
+          "low": 40.22,
+          "close": 40.32,
+          "volume": 2878
+        },
+        {
+          "date": "11/25/2026",
+          "open": 39.77,
+          "high": 40.3995,
+          "low": 39.77,
+          "close": 40.2754,
+          "volume": 18733
+        },
+        {
+          "date": "11/24/2026",
+          "open": 39.42,
+          "high": 39.94,
+          "low": 39.42,
+          "close": 39.75,
+          "volume": 4795
+        },
+        {
+          "date": "11/23/2026",
+          "open": 39.22,
+          "high": 39.4855,
+          "low": 39.21,
+          "close": 39.4855,
+          "volume": 3664
+        },
+        {
+          "date": "11/20/2026",
+          "open": 39.22,
+          "high": 39.575,
+          "low": 38.83,
+          "close": 38.8397,
+          "volume": 5488
+        }
+      ]
+    },
+    "IXF": {
+      "status": "ok",
+      "group": "sector",
+      "requested_at": "2026-12-04T14:36:26.869Z",
+      "received_at": "2026-12-04T14:36:27.451Z",
+      "data": {
+        "name": "NASDAQ Financial-100",
+        "price": 7053.49,
+        "net_change": 30.59,
+        "percent_change": 0.44,
+        "previous_close": 7022.9,
+        "day_low": 7052.47,
+        "day_high": 7071.23,
+        "delta_indicator": "up",
+        "is_real_time": false,
+        "market_status": "Open",
+        "last_trade_at": "Dec 4, 2026 9:35 AM ET"
+      },
+      "historical": [
+        {
+          "date": "12/03/2026",
+          "open": 6953.34,
+          "high": 7025.29,
+          "low": 6943.14,
+          "close": 7022.9,
+          "volume": null
+        },
+        {
+          "date": "12/02/2026",
+          "open": 7101.89,
+          "high": 7167.36,
+          "low": 7099.93,
+          "close": 7124.78,
+          "volume": null
+        },
+        {
+          "date": "12/01/2026",
+          "open": 7132.96,
+          "high": 7152.65,
+          "low": 7082.52,
+          "close": 7090.29,
+          "volume": null
+        },
+        {
+          "date": "11/30/2026",
+          "open": 7111.75,
+          "high": 7125.74,
+          "low": 7043.57,
+          "close": 7079.61,
+          "volume": null
+        },
+        {
+          "date": "11/27/2026",
+          "open": 7088.76,
+          "high": 7110.66,
+          "low": 7043.98,
+          "close": 7103.53,
+          "volume": null
+        },
+        {
+          "date": "11/25/2026",
+          "open": 6864.74,
+          "high": 7014.02,
+          "low": 6838.81,
+          "close": 6996.94,
+          "volume": null
+        },
+        {
+          "date": "11/24/2026",
+          "open": 6901.87,
+          "high": 6980.05,
+          "low": 6887.06,
+          "close": 6945.91,
+          "volume": null
+        },
+        {
+          "date": "11/23/2026",
+          "open": 6933.54,
+          "high": 6975.22,
+          "low": 6913.19,
+          "close": 6932.83,
+          "volume": null
+        },
+        {
+          "date": "11/20/2026",
+          "open": 6917.96,
+          "high": 6985.24,
+          "low": 6748.14,
+          "close": 6763.55,
+          "volume": null
+        }
+      ]
+    },
+    "SOX": {
+      "status": "ok",
+      "group": "sub_sector",
+      "requested_at": "2026-12-04T14:36:27.664Z",
+      "received_at": "2026-12-04T14:36:27.799Z",
+      "data": {
+        "name": "PHLX Semiconductor Sector",
+        "price": 9480.39,
+        "net_change": -521.9,
+        "percent_change": -5.22,
+        "previous_close": 10002.29,
+        "day_low": 9437.81,
+        "day_high": 9496.15,
+        "delta_indicator": "down",
+        "is_real_time": false,
+        "market_status": "Open",
+        "last_trade_at": "Dec 4, 2026 9:34 AM ET"
+      },
+      "historical": [
+        {
+          "date": "12/03/2026",
+          "open": 9708.29,
+          "high": 10093.44,
+          "low": 9669.74,
+          "close": 10002.29,
+          "volume": null
+        },
+        {
+          "date": "12/02/2026",
+          "open": 9694.2,
+          "high": 9786.01,
+          "low": 9498.89,
+          "close": 9626.8,
+          "volume": null
+        },
+        {
+          "date": "12/01/2026",
+          "open": 9659.24,
+          "high": 9944.4,
+          "low": 9545.12,
+          "close": 9883.19,
+          "volume": null
+        },
+        {
+          "date": "11/30/2026",
+          "open": 9346.03,
+          "high": 9569.36,
+          "low": 9321.94,
+          "close": 9438.71,
+          "volume": null
+        },
+        {
+          "date": "11/27/2026",
+          "open": 9036.29,
+          "high": 9213.64,
+          "low": 8789.31,
+          "close": 9186.71,
+          "volume": null
+        },
+        {
+          "date": "11/25/2026",
+          "open": 8302.93,
+          "high": 8781.01,
+          "low": 8129.23,
+          "close": 8774.86,
+          "volume": null
+        },
+        {
+          "date": "11/24/2026",
+          "open": 9161.77,
+          "high": 9197.55,
+          "low": 8657.78,
+          "close": 8832.5,
+          "volume": null
+        },
+        {
+          "date": "11/23/2026",
+          "open": 9596.28,
+          "high": 9728.12,
+          "low": 9374.83,
+          "close": 9588.05,
+          "volume": null
+        },
+        {
+          "date": "11/20/2026",
+          "open": 9160.8,
+          "high": 9204.42,
+          "low": 8342.21,
+          "close": 8408.59,
+          "volume": null
+        }
+      ]
+    },
+    "HGX": {
+      "status": "ok",
+      "group": "sub_sector",
+      "requested_at": "2026-12-04T14:36:28.179Z",
+      "received_at": "2026-12-04T14:36:28.484Z",
+      "data": {
+        "name": "PHLX Housing Sector",
+        "price": 648.1,
+        "net_change": 6.9,
+        "percent_change": 1.08,
+        "previous_close": 641.2,
+        "day_low": 648.1,
+        "day_high": 650.92,
+        "delta_indicator": "up",
+        "is_real_time": false,
+        "market_status": "Open",
+        "last_trade_at": "Dec 4, 2026 9:35 AM ET"
+      },
+      "historical": [
+        {
+          "date": "12/03/2026",
+          "open": 633.0033,
+          "high": 641.9157,
+          "low": 633.0033,
+          "close": 641.1999,
+          "volume": null
+        },
+        {
+          "date": "12/02/2026",
+          "open": 642.03,
+          "high": 642.0965,
+          "low": 636.0349,
+          "close": 638.7493,
+          "volume": null
+        },
+        {
+          "date": "12/01/2026",
+          "open": 642.5369,
+          "high": 647.7827,
+          "low": 638.6474,
+          "close": 638.953,
+          "volume": null
+        },
+        {
+          "date": "11/30/2026",
+          "open": 660.5887,
+          "high": 660.9907,
+          "low": 648.3937,
+          "close": 648.6237,
+          "volume": null
+        },
+        {
+          "date": "11/27/2026",
+          "open": 658.7506,
+          "high": 664.173,
+          "low": 656.4264,
+          "close": 663.3911,
+          "volume": null
+        },
+        {
+          "date": "11/25/2026",
+          "open": 645.7382,
+          "high": 666.2528,
+          "low": 637.9219,
+          "close": 660.5747,
+          "volume": null
+        },
+        {
+          "date": "11/24/2026",
+          "open": 628.6601,
+          "high": 646.5708,
+          "low": 628.1063,
+          "close": 643.205,
+          "volume": null
+        },
+        {
+          "date": "11/23/2026",
+          "open": 625.5128,
+          "high": 631.3771,
+          "low": 616.9864,
+          "close": 630.3367,
+          "volume": null
+        },
+        {
+          "date": "11/20/2026",
+          "open": 622.3954,
+          "high": 634.8246,
+          "low": 615.3532,
+          "close": 616.3363,
+          "volume": null
+        }
+      ]
+    },
+    "OSX": {
+      "status": "ok",
+      "group": "sub_sector",
+      "requested_at": "2026-12-04T14:36:28.901Z",
+      "received_at": "2026-12-04T14:36:29.127Z",
+      "data": {
+        "name": "PHLX Oil Service Sector",
+        "price": 87.59,
+        "net_change": -0.5,
+        "percent_change": -0.57,
+        "previous_close": 88.09,
+        "day_low": 87.52,
+        "day_high": 87.86,
+        "delta_indicator": "down",
+        "is_real_time": false,
+        "market_status": "Open",
+        "last_trade_at": "Dec 4, 2026 9:35 AM ET"
+      },
+      "historical": [
+        {
+          "date": "12/03/2026",
+          "open": 88.5113,
+          "high": 89.0881,
+          "low": 87.971,
+          "close": 88.0885,
+          "volume": null
+        },
+        {
+          "date": "12/02/2026",
+          "open": 89.863,
+          "high": 90.692,
+          "low": 89.2483,
+          "close": 89.3329,
+          "volume": null
+        },
+        {
+          "date": "12/01/2026",
+          "open": 90.3589,
+          "high": 90.84,
+          "low": 89.2485,
+          "close": 89.6988,
+          "volume": null
+        },
+        {
+          "date": "11/30/2026",
+          "open": 89.7088,
+          "high": 89.8288,
+          "low": 88.5599,
+          "close": 88.5599,
+          "volume": null
+        },
+        {
+          "date": "11/27/2026",
+          "open": 88.3049,
+          "high": 88.7419,
+          "low": 87.7534,
+          "close": 88.7419,
+          "volume": null
+        },
+        {
+          "date": "11/25/2026",
+          "open": 82.6207,
+          "high": 86.5157,
+          "low": 82.2945,
+          "close": 86.3403,
+          "volume": null
+        },
+        {
+          "date": "11/24/2026",
+          "open": 82.615,
+          "high": 84.2811,
+          "low": 82.4932,
+          "close": 83.9089,
+          "volume": null
+        },
+        {
+          "date": "11/23/2026",
+          "open": 84.5629,
+          "high": 84.6881,
+          "low": 82.8113,
+          "close": 83.0637,
+          "volume": null
+        },
+        {
+          "date": "11/20/2026",
+          "open": 83.5021,
+          "high": 85.3533,
+          "low": 81.695,
+          "close": 81.9938,
+          "volume": null
+        }
+      ]
+    },
+    "UTY": {
+      "status": "ok",
+      "group": "sub_sector",
+      "requested_at": "2026-12-04T14:36:29.369Z",
+      "received_at": "2026-12-04T14:36:29.672Z",
+      "data": {
+        "name": "PHLX Utility Sector",
+        "price": 1144.94,
+        "net_change": 2.84,
+        "percent_change": 0.25,
+        "previous_close": 1142.1,
+        "day_low": 1144.92,
+        "day_high": 1147.39,
+        "delta_indicator": "up",
+        "is_real_time": false,
+        "market_status": "Open",
+        "last_trade_at": "Dec 4, 2026 9:35 AM ET"
+      },
+      "historical": [
+        {
+          "date": "12/03/2026",
+          "open": 1135.6,
+          "high": 1145.94,
+          "low": 1135.6,
+          "close": 1142.1,
+          "volume": null
+        },
+        {
+          "date": "12/02/2026",
+          "open": 1126.67,
+          "high": 1142.69,
+          "low": 1126.58,
+          "close": 1139.02,
+          "volume": null
+        },
+        {
+          "date": "12/01/2026",
+          "open": 1117.08,
+          "high": 1122.59,
+          "low": 1110.66,
+          "close": 1122.11,
+          "volume": null
+        },
+        {
+          "date": "11/30/2026",
+          "open": 1122.44,
+          "high": 1122.52,
+          "low": 1109.63,
+          "close": 1115.18,
+          "volume": null
+        },
+        {
+          "date": "11/27/2026",
+          "open": 1118.17,
+          "high": 1120.88,
+          "low": 1116.6,
+          "close": 1119.89,
+          "volume": null
+        },
+        {
+          "date": "11/25/2026",
+          "open": 1114.49,
+          "high": 1123.67,
+          "low": 1113.99,
+          "close": 1119.05,
+          "volume": null
+        },
+        {
+          "date": "11/24/2026",
+          "open": 1106.13,
+          "high": 1120.3,
+          "low": 1102.65,
+          "close": 1114.52,
+          "volume": null
+        },
+        {
+          "date": "11/23/2026",
+          "open": 1104.61,
+          "high": 1111.73,
+          "low": 1099.22,
+          "close": 1110.62,
+          "volume": null
+        },
+        {
+          "date": "11/20/2026",
+          "open": 1111.2,
+          "high": 1117.89,
+          "low": 1097.52,
+          "close": 1099.3,
+          "volume": null
+        }
+      ]
+    },
+    "XAU": {
+      "status": "ok",
+      "group": "sub_sector",
+      "requested_at": "2026-12-04T14:36:29.957Z",
+      "received_at": "2026-12-04T14:36:30.277Z",
+      "data": {
+        "name": "PHLX Gold/Silver Sector",
+        "price": 328.01,
+        "net_change": 3.65,
+        "percent_change": 1.13,
+        "previous_close": 324.36,
+        "day_low": 325.47,
+        "day_high": 328.95,
+        "delta_indicator": "up",
+        "is_real_time": false,
+        "market_status": "Open",
+        "last_trade_at": "Dec 4, 2026 9:35 AM ET"
+      },
+      "historical": [
+        {
+          "date": "12/03/2026",
+          "open": 324.9011,
+          "high": 329.8744,
+          "low": 322.9438,
+          "close": 324.3569,
+          "volume": null
+        },
+        {
+          "date": "12/02/2026",
+          "open": 317.264,
+          "high": 320.3346,
+          "low": 313.6684,
+          "close": 316.9895,
+          "volume": null
+        },
+        {
+          "date": "12/01/2026",
+          "open": 314.3051,
+          "high": 316.4126,
+          "low": 310.4161,
+          "close": 312.7874,
+          "volume": null
+        },
+        {
+          "date": "11/30/2026",
+          "open": 312.2557,
+          "high": 314.7164,
+          "low": 310.699,
+          "close": 311.6746,
+          "volume": null
+        },
+        {
+          "date": "11/27/2026",
+          "open": 308.9038,
+          "high": 315.9151,
+          "low": 307.0883,
+          "close": 315.5594,
+          "volume": null
+        },
+        {
+          "date": "11/25/2026",
+          "open": 279.0671,
+          "high": 297.2377,
+          "low": 272.3098,
+          "close": 295.9816,
+          "volume": null
+        },
+        {
+          "date": "11/24/2026",
+          "open": 288.9461,
+          "high": 292.9597,
+          "low": 283.8391,
+          "close": 286.5,
+          "volume": null
+        },
+        {
+          "date": "11/23/2026",
+          "open": 286.2902,
+          "high": 295.0369,
+          "low": 284.8821,
+          "close": 291.9162,
+          "volume": null
+        },
+        {
+          "date": "11/20/2026",
+          "open": 285.1408,
+          "high": 287.1017,
+          "low": 272.5122,
+          "close": 273.9621,
+          "volume": null
+        }
+      ]
+    },
+    "QNET": {
+      "status": "ok",
+      "group": "sub_sector",
+      "requested_at": "2026-12-04T14:36:30.489Z",
+      "received_at": "2026-12-04T14:36:30.812Z",
+      "data": {
+        "name": "NASDAQ Internet Index",
+        "price": 1498.49,
+        "net_change": 14.71,
+        "percent_change": 0.99,
+        "previous_close": 1483.78,
+        "day_low": 1483.84,
+        "day_high": 1500.68,
+        "delta_indicator": "up",
+        "is_real_time": false,
+        "market_status": "Open",
+        "last_trade_at": "Dec 4, 2026 9:35 AM ET"
+      },
+      "historical": [
+        {
+          "date": "12/03/2026",
+          "open": 1484.92,
+          "high": 1487.59,
+          "low": 1470,
+          "close": 1483.78,
+          "volume": null
+        },
+        {
+          "date": "12/02/2026",
+          "open": 1508,
+          "high": 1511.58,
+          "low": 1497.3,
+          "close": 1505.45,
+          "volume": null
+        },
+        {
+          "date": "12/01/2026",
+          "open": 1488.08,
+          "high": 1507.63,
+          "low": 1483.69,
+          "close": 1505.66,
+          "volume": null
+        },
+        {
+          "date": "11/30/2026",
+          "open": 1490.37,
+          "high": 1501.13,
+          "low": 1482.44,
+          "close": 1495.61,
+          "volume": null
+        },
+        {
+          "date": "11/27/2026",
+          "open": 1490.01,
+          "high": 1498.56,
+          "low": 1484.58,
+          "close": 1493.7,
+          "volume": null
+        },
+        {
+          "date": "11/25/2026",
+          "open": 1427.33,
+          "high": 1473.52,
+          "low": 1408.05,
+          "close": 1466.74,
+          "volume": null
+        },
+        {
+          "date": "11/24/2026",
+          "open": 1440.02,
+          "high": 1469.6,
+          "low": 1439.17,
+          "close": 1455.94,
+          "volume": null
+        },
+        {
+          "date": "11/23/2026",
+          "open": 1450.43,
+          "high": 1458.65,
+          "low": 1430.71,
+          "close": 1448.76,
+          "volume": null
+        },
+        {
+          "date": "11/20/2026",
+          "open": 1434.84,
+          "high": 1462.12,
+          "low": 1394.12,
+          "close": 1399.43,
+          "volume": null
+        }
+      ]
+    },
+    "NDXT": {
+      "status": "ok",
+      "group": "sub_sector",
+      "requested_at": "2026-12-04T14:36:31.056Z",
+      "received_at": "2026-12-04T14:36:31.451Z",
+      "data": {
+        "name": "NASDAQ-100 Technology Sector Index",
+        "price": 14905.17,
+        "net_change": -315.83,
+        "percent_change": -2.07,
+        "previous_close": 15221,
+        "day_low": 14830.95,
+        "day_high": 14928.27,
+        "delta_indicator": "down",
+        "is_real_time": false,
+        "market_status": "Open",
+        "last_trade_at": "Dec 4, 2026 9:34 AM ET"
+      },
+      "historical": [
+        {
+          "date": "12/03/2026",
+          "open": 14914.54,
+          "high": 15341.91,
+          "low": 14877.64,
+          "close": 15221,
+          "volume": null
+        },
+        {
+          "date": "12/02/2026",
+          "open": 14890.06,
+          "high": 15002.29,
+          "low": 14704.79,
+          "close": 14881.79,
+          "volume": null
+        },
+        {
+          "date": "12/01/2026",
+          "open": 14765.59,
+          "high": 15094.03,
+          "low": 14654.19,
+          "close": 15059.36,
+          "volume": null
+        },
+        {
+          "date": "11/30/2026",
+          "open": 14499.89,
+          "high": 14761.19,
+          "low": 14487.81,
+          "close": 14623.36,
+          "volume": null
+        },
+        {
+          "date": "11/27/2026",
+          "open": 14184.57,
+          "high": 14390.71,
+          "low": 13942.1,
+          "close": 14371.94,
+          "volume": null
+        },
+        {
+          "date": "11/25/2026",
+          "open": 13274.46,
+          "high": 13867.33,
+          "low": 13079.39,
+          "close": 13852.7,
+          "volume": null
+        },
+        {
+          "date": "11/24/2026",
+          "open": 14078.08,
+          "high": 14123.03,
+          "low": 13722.68,
+          "close": 13867.26,
+          "volume": null
+        },
+        {
+          "date": "11/23/2026",
+          "open": 14545.6,
+          "high": 14628,
+          "low": 14216.83,
+          "close": 14444.94,
+          "volume": null
+        },
+        {
+          "date": "11/20/2026",
+          "open": 14108.52,
+          "high": 14246.1,
+          "low": 13247.59,
+          "close": 13315.12,
+          "volume": null
+        }
+      ]
+    },
+    "NDXX": {
+      "status": "ok",
+      "group": "sub_sector",
+      "requested_at": "2026-12-04T14:36:31.856Z",
+      "received_at": "2026-12-04T14:36:32.109Z",
+      "data": {
+        "name": "NASDAQ-100 Ex-Tech Sector Index",
+        "price": 6175.06,
+        "net_change": 42.5,
+        "percent_change": 0.69,
+        "previous_close": 6132.56,
+        "day_low": 6151.75,
+        "day_high": 6178.96,
+        "delta_indicator": "up",
+        "is_real_time": false,
+        "market_status": "Open",
+        "last_trade_at": "Dec 4, 2026 9:35 AM ET"
+      },
+      "historical": [
+        {
+          "date": "12/03/2026",
+          "open": 6087.93,
+          "high": 6138.68,
+          "low": 6087.93,
+          "close": 6132.56,
+          "volume": null
+        },
+        {
+          "date": "12/02/2026",
+          "open": 6139.51,
+          "high": 6191.1,
+          "low": 6139.51,
+          "close": 6167.48,
+          "volume": null
+        },
+        {
+          "date": "12/01/2026",
+          "open": 6080.99,
+          "high": 6136.81,
+          "low": 6076.78,
+          "close": 6125.32,
+          "volume": null
+        },
+        {
+          "date": "11/30/2026",
+          "open": 6117.77,
+          "high": 6130.06,
+          "low": 6054.99,
+          "close": 6090.59,
+          "volume": null
+        },
+        {
+          "date": "11/27/2026",
+          "open": 6065.95,
+          "high": 6116.14,
+          "low": 6048.92,
+          "close": 6113.7,
+          "volume": null
+        },
+        {
+          "date": "11/25/2026",
+          "open": 5938.14,
+          "high": 6059.35,
+          "low": 5890.52,
+          "close": 6026.24,
+          "volume": null
+        },
+        {
+          "date": "11/24/2026",
+          "open": 5901.65,
+          "high": 6009.98,
+          "low": 5895.6,
+          "close": 5994.99,
+          "volume": null
+        },
+        {
+          "date": "11/23/2026",
+          "open": 5892.37,
+          "high": 5935.93,
+          "low": 5860.66,
+          "close": 5921.39,
+          "volume": null
+        },
+        {
+          "date": "11/20/2026",
+          "open": 5863.18,
+          "high": 5932.39,
+          "low": 5756.25,
+          "close": 5769.43,
+          "volume": null
+        }
+      ]
+    },
+    "NBIJR": {
+      "status": "ok",
+      "group": "sub_sector",
+      "requested_at": "2026-12-04T14:36:32.321Z",
+      "received_at": "2026-12-04T14:36:32.521Z",
+      "data": {
+        "name": "Nasdaq Junior Biotechnology Index",
+        "price": 819.15,
+        "net_change": 0,
+        "percent_change": 0,
+        "previous_close": 819.15,
+        "day_low": 817.76,
+        "day_high": 835.64,
+        "delta_indicator": "unch",
+        "is_real_time": false,
+        "market_status": "Open",
+        "last_trade_at": "Dec 8, 2023 5:16 PM ET"
+      },
+      "historical": [
+        {
+          "date": "12/03/2026",
+          "open": 0,
+          "high": 0,
+          "low": 0,
+          "close": 819.1537,
+          "volume": null
+        },
+        {
+          "date": "12/02/2026",
+          "open": 0,
+          "high": 0,
+          "low": 0,
+          "close": 819.1537,
+          "volume": null
+        },
+        {
+          "date": "12/01/2026",
+          "open": 0,
+          "high": 0,
+          "low": 0,
+          "close": 819.1537,
+          "volume": null
+        },
+        {
+          "date": "11/30/2026",
+          "open": 0,
+          "high": 0,
+          "low": 0,
+          "close": 819.1537,
+          "volume": null
+        },
+        {
+          "date": "11/27/2026",
+          "open": 0,
+          "high": 0,
+          "low": 0,
+          "close": 819.1537,
+          "volume": null
+        },
+        {
+          "date": "11/25/2026",
+          "open": 0,
+          "high": 0,
+          "low": 0,
+          "close": 819.1537,
+          "volume": null
+        },
+        {
+          "date": "11/24/2026",
+          "open": 0,
+          "high": 0,
+          "low": 0,
+          "close": 819.1537,
+          "volume": null
+        },
+        {
+          "date": "11/23/2026",
+          "open": 0,
+          "high": 0,
+          "low": 0,
+          "close": 819.1537,
+          "volume": null
+        },
+        {
+          "date": "11/20/2026",
+          "open": 0,
+          "high": 0,
+          "low": 0,
+          "close": 819.1537,
+          "volume": null
+        }
+      ]
+    },
+    "NQCYBRT": {
+      "status": "ok",
+      "group": "sub_sector",
+      "requested_at": "2026-12-04T14:36:32.824Z",
+      "received_at": "2026-12-04T14:36:33.107Z",
+      "data": {
+        "name": "Nasdaq CTA Cybersecurity Index",
+        "price": 5916.77,
+        "net_change": 65.49,
+        "percent_change": 1.12,
+        "previous_close": 5851.28,
+        "day_low": 5829.66,
+        "day_high": 5916.77,
+        "delta_indicator": "up",
+        "is_real_time": false,
+        "market_status": "Open",
+        "last_trade_at": "Dec 4, 2026 9:35 AM ET"
+      },
+      "historical": [
+        {
+          "date": "12/03/2026",
+          "open": 5405.88,
+          "high": 5938.88,
+          "low": 5399.73,
+          "close": 5851.28,
+          "volume": null
+        },
+        {
+          "date": "12/02/2026",
+          "open": 5350.97,
+          "high": 5416,
+          "low": 5235.91,
+          "close": 5400.44,
+          "volume": null
+        },
+        {
+          "date": "12/01/2026",
+          "open": 5346.63,
+          "high": 5384.95,
+          "low": 5288.84,
+          "close": 5349.26,
+          "volume": null
+        },
+        {
+          "date": "11/30/2026",
+          "open": 5160.79,
+          "high": 5390.3,
+          "low": 5160.08,
+          "close": 5344.23,
+          "volume": null
+        },
+        {
+          "date": "11/27/2026",
+          "open": 5010.69,
+          "high": 5164.29,
+          "low": 4996.9,
+          "close": 5161.68,
+          "volume": null
+        },
+        {
+          "date": "11/25/2026",
+          "open": 4979.88,
+          "high": 5009.62,
+          "low": 5005.89,
+          "close": 5008.93,
+          "volume": null
+        },
+        {
+          "date": "11/24/2026",
+          "open": 5011.88,
+          "high": 5048.57,
+          "low": 4959.69,
+          "close": 4978.83,
+          "volume": null
+        },
+        {
+          "date": "11/23/2026",
+          "open": 4823.39,
+          "high": 5065.86,
+          "low": 4822.1,
+          "close": 5011,
+          "volume": null
+        },
+        {
+          "date": "11/20/2026",
+          "open": 5084.31,
+          "high": 5086.36,
+          "low": 4802.97,
+          "close": 4822.49,
+          "volume": null
+        }
+      ]
+    },
+    "CELS": {
+      "status": "ok",
+      "group": "sub_sector",
+      "requested_at": "2026-12-04T14:36:33.410Z",
+      "received_at": "2026-12-04T14:36:33.582Z",
+      "data": {
+        "name": "NASDAQ Clean Edge Green Energy Index",
+        "price": 573.04,
+        "net_change": -13.48,
+        "percent_change": -2.3,
+        "previous_close": 586.52,
+        "day_low": 571.44,
+        "day_high": 574.74,
+        "delta_indicator": "down",
+        "is_real_time": false,
+        "market_status": "Open",
+        "last_trade_at": "Dec 4, 2026 9:35 AM ET"
+      },
+      "historical": [
+        {
+          "date": "12/03/2026",
+          "open": 576.75,
+          "high": 591.5501,
+          "low": 574.9622,
+          "close": 586.5217,
+          "volume": null
+        },
+        {
+          "date": "12/02/2026",
+          "open": 570.0978,
+          "high": 578.3605,
+          "low": 568.4814,
+          "close": 573.9484,
+          "volume": null
+        },
+        {
+          "date": "12/01/2026",
+          "open": 559.9346,
+          "high": 579.302,
+          "low": 557.9248,
+          "close": 577.2427,
+          "volume": null
+        },
+        {
+          "date": "11/30/2026",
+          "open": 536.117,
+          "high": 546.9934,
+          "low": 534.5065,
+          "close": 545.2537,
+          "volume": null
+        },
+        {
+          "date": "11/27/2026",
+          "open": 523.233,
+          "high": 530.2292,
+          "low": 514.0924,
+          "close": 529.2984,
+          "volume": null
+        },
+        {
+          "date": "11/25/2026",
+          "open": 480.5147,
+          "high": 509.5795,
+          "low": 475.2148,
+          "close": 506.9416,
+          "volume": null
+        },
+        {
+          "date": "11/24/2026",
+          "open": 511.67,
+          "high": 512.0106,
+          "low": 493.4942,
+          "close": 502.3516,
+          "volume": null
+        },
+        {
+          "date": "11/23/2026",
+          "open": 527.8449,
+          "high": 531.2052,
+          "low": 520.9666,
+          "close": 523.542,
+          "volume": null
+        },
+        {
+          "date": "11/20/2026",
+          "open": 513.8792,
+          "high": 520.5747,
+          "low": 478.2796,
+          "close": 481.2888,
+          "volume": null
+        }
+      ]
+    },
+    "CPQ": {
+      "status": "ok",
+      "group": "sub_sector",
+      "requested_at": "2026-12-04T14:36:34.081Z",
+      "received_at": "2026-12-04T14:36:34.378Z",
+      "data": {
+        "name": "ISE CTA Cloud Computing Index",
+        "price": 1738.88,
+        "net_change": 12.94,
+        "percent_change": 0.75,
+        "previous_close": 1725.94,
+        "day_low": 1720.97,
+        "day_high": 1741.17,
+        "delta_indicator": "up",
+        "is_real_time": false,
+        "market_status": "Open",
+        "last_trade_at": "Dec 4, 2026 9:35 AM ET"
+      },
+      "historical": [
+        {
+          "date": "12/03/2026",
+          "open": 1689.18,
+          "high": 1743.57,
+          "low": 1685.48,
+          "close": 1725.94,
+          "volume": null
+        },
+        {
+          "date": "12/02/2026",
+          "open": 1676.74,
+          "high": 1684.74,
+          "low": 1649.93,
+          "close": 1679.68,
+          "volume": null
+        },
+        {
+          "date": "12/01/2026",
+          "open": 1648.92,
+          "high": 1678.84,
+          "low": 1641.35,
+          "close": 1675.48,
+          "volume": null
+        },
+        {
+          "date": "11/30/2026",
+          "open": 1636.15,
+          "high": 1668.03,
+          "low": 1634.77,
+          "close": 1651.53,
+          "volume": null
+        },
+        {
+          "date": "11/27/2026",
+          "open": 1611.16,
+          "high": 1630.86,
+          "low": 1602.98,
+          "close": 1629.34,
+          "volume": null
+        },
+        {
+          "date": "11/25/2026",
+          "open": 1544.11,
+          "high": 1589.26,
+          "low": 1503.91,
+          "close": 1585.2,
+          "volume": null
+        },
+        {
+          "date": "11/24/2026",
+          "open": 1605.74,
+          "high": 1615.77,
+          "low": 1581.3,
+          "close": 1590.55,
+          "volume": null
+        },
+        {
+          "date": "11/23/2026",
+          "open": 1592.32,
+          "high": 1639.03,
+          "low": 1592.32,
+          "close": 1618.16,
+          "volume": null
+        },
+        {
+          "date": "11/20/2026",
+          "open": 1584.27,
+          "high": 1595.98,
+          "low": 1514.76,
+          "close": 1521.47,
+          "volume": null
+        }
+      ]
+    },
+    "BKX": {
+      "status": "ok",
+      "group": "sub_sector",
+      "requested_at": "2026-12-04T14:36:34.634Z",
+      "received_at": "2026-12-04T14:36:34.854Z",
+      "data": {
+        "name": "KBW Bank Index",
+        "price": 162.28,
+        "net_change": -0.39,
+        "percent_change": -0.24,
+        "previous_close": 162.67,
+        "day_low": 162.26,
+        "day_high": 162.99,
+        "delta_indicator": "down",
+        "is_real_time": false,
+        "market_status": "Open",
+        "last_trade_at": "Dec 4, 2026 9:35 AM ET"
+      },
+      "historical": [
+        {
+          "date": "12/03/2026",
+          "open": 162.4873,
+          "high": 163.3164,
+          "low": 161.2854,
+          "close": 162.6676,
+          "volume": null
+        },
+        {
+          "date": "12/02/2026",
+          "open": 165.4084,
+          "high": 167.6233,
+          "low": 165.2642,
+          "close": 165.3934,
+          "volume": null
+        },
+        {
+          "date": "12/01/2026",
+          "open": 166.0346,
+          "high": 166.5774,
+          "low": 164.7714,
+          "close": 165.1213,
+          "volume": null
+        },
+        {
+          "date": "11/30/2026",
+          "open": 166.2379,
+          "high": 166.9258,
+          "low": 165.1162,
+          "close": 165.178,
+          "volume": null
+        },
+        {
+          "date": "11/27/2026",
+          "open": 165.852,
+          "high": 166.7753,
+          "low": 165.311,
+          "close": 165.9454,
+          "volume": null
+        },
+        {
+          "date": "11/25/2026",
+          "open": 160.682,
+          "high": 164.2449,
+          "low": 159.7446,
+          "close": 163.7332,
+          "volume": null
+        },
+        {
+          "date": "11/24/2026",
+          "open": 162.2448,
+          "high": 164.0563,
+          "low": 161.1493,
+          "close": 163.1658,
+          "volume": null
+        },
+        {
+          "date": "11/23/2026",
+          "open": 162.5673,
+          "high": 163.9932,
+          "low": 161.6239,
+          "close": 162.8486,
+          "volume": null
+        },
+        {
+          "date": "11/20/2026",
+          "open": 163.3599,
+          "high": 164.3084,
+          "low": 158.1245,
+          "close": 158.6664,
+          "volume": null
+        }
+      ]
+    }
+  },
+  "phase": "open",
+  "market_date": "2026-12-04"
+}
